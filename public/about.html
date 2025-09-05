@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>เกี่ยวกับเรา - สี่คนในทีม</title>
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+		body {
+			font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+			background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+			min-height: 100vh;
+			color: #333;
+		}
+		.container {
+			max-width: 1200px;
+			margin: 0 auto;
+			padding: 20px;
+		}
+		.header {
+			text-align: center;
+			margin-bottom: 50px;
+			color: white;
+		}
+		.header h1 {
+			font-size: 3rem;
+			margin-bottom: 10px;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+		}
+		.header p {
+			font-size: 1.2rem;
+			opacity: 0.9;
+		}
+		.team-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+			gap: 30px;
+			margin-bottom: 50px;
+		}
+		.person-card {
+			background: white;
+			border-radius: 20px;
+			padding: 30px;
+			text-align: center;
+			box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+			transition: all 0.3s ease;
+			position: relative;
+			overflow: hidden;
+		}
+		.person-card:hover {
+			transform: translateY(-10px);
+			box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+		}
+		.person-card::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			height: 5px;
+			background: var(--accent-color);
+		}
+		.avatar {
+			width: 120px;
+			height: 120px;
+			border-radius: 50%;
+			margin: 0 auto 20px;
+			background: var(--accent-color);
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			font-size: 3rem;
+			color: white;
+			font-weight: bold;
+		}
+		.person-name {
+			font-size: 1.5rem;
+			font-weight: bold;
+			color: #2c3e50;
+			margin-bottom: 10px;
+		}
+		.person-role {
+			color: var(--accent-color);
+			font-weight: 600;
+			margin-bottom: 10px;
+		}
+		.person-age {
+			color: #7f8c8d;
+			margin-bottom: 15px;
+		}
+		.person-hobby {
+			background: #f8f9fa;
+			padding: 10px 15px;
+			border-radius: 20px;
+			font-size: 0.9rem;
+			color: #6c757d;
+			margin-bottom: 15px;
+			display: inline-block;
+		}
+		.person-description {
+			color: #5a6c7d;
+			line-height: 1.6;
+			font-style: italic;
+		}
+		.stats-section {
+			background: rgba(255,255,255,0.1);
+			backdrop-filter: blur(10px);
+			border-radius: 20px;
+			padding: 30px;
+			margin-top: 50px;
+			color: white;
+		}
+		.stats-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+			gap: 30px;
+			text-align: center;
+		}
+		.stat-item {
+			padding: 20px;
+		}
+		.stat-number {
+			font-size: 2.5rem;
+			font-weight: bold;
+			color: #ffd700;
+			display: block;
+			margin-bottom: 5px;
+		}
+		.stat-label {
+			font-size: 1rem;
+			opacity: 0.9;
+		}
+		.navigation {
+			text-align: center;
+			margin-top: 30px;
+		}
+		.nav-link {
+			display: inline-block;
+			margin: 0 15px;
+			padding: 12px 25px;
+			background: rgba(255,255,255,0.2);
+			color: white;
+			text-decoration: none;
+			border-radius: 25px;
+			transition: all 0.3s ease;
+			backdrop-filter: blur(5px);
+		}
+		.nav-link:hover {
+			background: rgba(255,255,255,0.3);
+			transform: translateY(-2px);
+		}
+		.person-1 { --accent-color: #3498db; }
+		.person-2 { --accent-color: #e74c3c; }
+		.person-3 { --accent-color: #2ecc71; }
+		.person-4 { --accent-color: #9b59b6; }
+		@media (max-width: 768px) {
+			.header h1 {
+				font-size: 2rem;
+			}
+			.person-card {
+				padding: 20px;
+			}
+			.avatar {
+				width: 100px;
+				height: 100px;
+				font-size: 2.5rem;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="container">
+		<div class="header">
+			<h1>เกี่ยวกับทีมของเรา</h1>
+			<p>พบกับสี่คนที่ทำให้โปรเจกต์นี้เป็นไปได้</p>
+			<h1>About</h1>
+		</div>
+		<div class="team-grid">
+			<div class="person-card person-1">
+				<div class="avatar">ธี</div>
+				<div class="person-name">ธีรภัทร อินทโร</div>
+				<div class="person-role">Full Stack Developer</div>
+				<div class="person-age">อีเมล: thxrmor2@gmail.com</div>
+			</div>
+			<div class="person-card person-2">
+				<div class="avatar">เตอร์</div>
+				<div class="person-name">สิทธินันท์ ชัยสิทธิ์</div>
+				<div class="person-role">UI/UX Designer</div>
+				<div class="person-age">อีเมล: darksideez62@gmail.com</div>
+			</div>
+			<div class="person-card person-3">
+				<div class="avatar">นาย</div>
+				<div class="person-name">พชรพล พุ่มพิน</div>
+				<div class="person-role">Backend Developer</div>
+				<div class="person-age">อีเมล: aszxcvbn1000@gmail.com</div>
+			</div>
+			<div class="person-card person-4">
+				<div class="avatar">เก็ต</div>
+				<div class="person-name">อภิสิทธิ์ สุนันท์</div>
+				<div class="person-role">Project Manager</div>
+				<div class="person-age">อีเมล: apisitget67@gmail.com</div>
+			</div>
+		</div>
+	</div>
+	<script>
+		document.addEventListener('DOMContentLoaded', function() {
+			const cards = document.querySelectorAll('.person-card');
+			cards.forEach((card, index) => {
+				card.style.opacity = '0';
+				card.style.transform = 'translateY(50px)';
+				setTimeout(() => {
+					card.style.transition = 'all 0.6s ease';
+					card.style.opacity = '1';
+					card.style.transform = 'translateY(0)';
+				}, index * 200);
+			});
+		});
+		function showTeamDetails() {
+			const details = `
+⭐ รายละเอียดเพิ่มเติมของทีม ⭐
+
+👨‍💻 ธีรพัทธร - ชอบเขียนโค้ดตอนดึก และดื่มกาแฟ 5 แก้วต่อวัน
+🎨 สิทธินันท์ - เชี่ยวชาญ UI/UX Design และมีแมวเลี้ยง 2 ตัว
+🎵 พชรพล - เล่นกีต้าร์ได้ 15 เพลง และกำลังฝึกเปียโน
+🌿 อภิสิทธิ์ - มีสวนต้นไม้ 30+ ชนิด และทำคอมโพสต์เอง
+
+💡 เราทำงานร่วมกันมา 2 ปี และสร้างโปรเจกต์สำเร็จแล้ว 12 โปรเจกต์!
+			`;
+			alert(details);
+		}
+		document.querySelectorAll('.person-card').forEach(card => {
+			card.addEventListener('mouseenter', function() {
+				this.style.transform = 'translateY(-10px) scale(1.02)';
+			});
+			card.addEventListener('mouseleave', function() {
+				this.style.transform = 'translateY(0) scale(1)';
+			});
+		});
+	</script>
+</body>
+</html>
